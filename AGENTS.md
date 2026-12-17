@@ -31,7 +31,7 @@
 
 ## Repository hygiene
 
-- Submit changes through pull requests. Do not force-push, direct-push to the default branch, or merge without explicit authorization.
+- Submit changes through pull requests. Never force-push or push directly to the default branch. When a maintainer delegates repository delivery, merge the verified in-scope PR by default. Respect narrower requests and holds. Check the base, exact reviewed head, required checks and reviews, branch protections and release effects. Verify the result on the remote. A merge does not authorize deployment.
 - Keep source, comments, and documentation technical and portable. Exclude session notes and deployment-specific status.
 - Do not commit machine paths, account/device IDs, live destinations, credentials, transcripts, recordings, databases, local settings, or generated Shortcut binaries.
 - Review the diff and staged paths before committing. `.gitignore` is not a security boundary.
